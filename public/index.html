@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Фитнес клуб">
+  <title>Фитнес Клуб</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<header>
+  <h1>Фитнес клуб</h1>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="coach.html">Тренеры</a>
+    <a href="inventory.html">Инвентарь</a>
+    <a href="auth.html" id="authLink">Войти</a>
+    <a href="admin.html" id="adminLink" style="display:none;">Админ</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Описание</h2>
+    <p>Описание</p>
+  </section>
+</main>
+
+<script type="module">
+import { getSession } from "./js/session.js";
+
+const userId = getSession();
+if (userId) {
+  document.getElementById("authLink").style.display = "none";
+  document.getElementById("adminLink").style.display = "inline";
+}
+</script>
+</body>
+</html>
