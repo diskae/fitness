@@ -44,5 +44,5 @@ form.addEventListener("submit", async (e) => {
   }
 
   localStorage.setItem("userId", newUserRef.key);
-  window.location.href = "";
+  window.location.href = "index.html";
 });
